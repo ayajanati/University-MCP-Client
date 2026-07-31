@@ -2,7 +2,7 @@
 
 A Spring Boot application that connects to an MCP server and exposes a `/chat` HTTP endpoint powered by **Google Gemini** via Spring AI. Gemini calls tools exposed by the MCP server to answer questions.
 
-Companion server project: **[demo-universite](https://github.com/ayajanati/demo-universite)**.
+Companion server project: **[University-MCP-Server](https://github.com/ayajanati/university-mcp-server.git)**.
 
 ## Tech stack
 
