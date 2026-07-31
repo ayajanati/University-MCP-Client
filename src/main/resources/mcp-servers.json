@@ -1,0 +1,13 @@
+
+{
+  "mcpServers": {
+    "university": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "C:\\mcp\\demo-universite-1.0.0.jar"
+      ]
+    }
+  }
+}
+
